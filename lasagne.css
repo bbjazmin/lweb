@@ -1,0 +1,12 @@
+body {
+  background-color: #dfc6ed;
+  text-align: center;
+  margin: 0;
+}
+
+img {
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+  margin-top: 30px;
+}

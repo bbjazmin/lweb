@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #d9c9f3, #f9d3e0);
+    color: #333;
+}
+
+header, footer {
+    text-align: center;
+    background-color: #b24ae2;
+    color: white;
+    padding: 15px 0;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+aside {
+    background-color: #ffe3ec;
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    margin: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+aside img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+article {
+    background-color: #d1c1f3;
+    border-radius: 15px;
+    padding: 20px;
+    flex: 1;
+    margin: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    min-width: 300px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #b24ae2;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2bbfb;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #e1d7f0;
+}
+
+td, th {
+    text-align: left;
+    padding: 10px;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #333;
+}
+.gomb {
+    display: inline-block;
+    background-color: #774ae2;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.gomb:hover {
+    background-color: #7435bd;
+}
+
+.footer-gomb {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.gomb {
+    padding: 12px 30px;
+    background-color: #a855f7; /* lila */
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.gomb:hover {
+    background-color: #9333ea;
+    transform: scale(1.05);
+}
+
+
+
+footer {
+    background-color: #b24ae2;
+    color: white;
+    padding: 10px 0;
+}
+/* SZÍV */
+.heart {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    margin-left: 10px;
+    position: relative;
+    transform: rotate(45deg);
+    animation: colorchange 4s infinite;
+}
+
+
+.heart::before,
+.heart::after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: inherit;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.heart::before {
+    top: -10px;
+    left: 0;
+}
+
+.heart::after {
+    left: -10px;
+    top: 0;
+}
+
+@keyframes colorchange {
+    0%   { background-color: red; }
+    33%  { background-color: hotpink; }
+    66%  { background-color: red; }
+    100% { background-color: hotpink; }
+}
